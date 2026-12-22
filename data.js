@@ -15,7 +15,7 @@ window.SITE = {
     title: "Undergraduate Student",
     affiliation: "Peking University",
     avatar: "",                            // 如 "assets/img/avatar.jpg"；留空则显示姓名首字母
-    email: "xinzeliu@stu.pku.edu.cn",
+    email: "xinzeliu.mail@gmail.com",
     // 链接：不需要的留空即可
     links: {
       "Google Scholar": "",
